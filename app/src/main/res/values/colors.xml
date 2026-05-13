@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#1C1A17</color>
+    <color name="bg_card">#2A2520</color>
+    <color name="bg_input">#332E28</color>
+    <color name="orange_primary">#E87722</color>
+    <color name="orange_light">#F59340</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_gray">#9E9E9E</color>
+    <color name="text_orange">#E87722</color>
+    <color name="divider">#3A3530</color>
+    <color name="black">#000000</color>
+    <color name="status_bar">#1C1A17</color>
+</resources>

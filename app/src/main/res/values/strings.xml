@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskMaster</string>
+    <string name="tagline">Organize your tasks efficiently</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_logout">Log Out</string>
+    <string name="btn_sign_out">Sign Out</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_search">Search tasks....</string>
+    <string name="hint_new_task">Enter your task....</string>
+    <string name="label_all">All</string>
+    <string name="label_in_progress">In Progress</string>
+    <string name="label_done">Done</string>
+    <string name="label_today">TODAY</string>
+    <string name="label_see_all">See all</string>
+    <string name="label_my_tasks">My Tasks</string>
+    <string name="label_good_morning">Good Morning 👋</string>
+    <string name="label_add_new_task">Add New Task</string>
+    <string name="label_ok">OK</string>
+    <string name="label_developer_info">Developer Info</string>
+    <string name="label_user_info">User Info</string>
+    <string name="label_welcome_back">Welcome Back!</string>
+    <string name="label_create_account">Create An Account</string>
+    <string name="label_no_account">Don\'t have an account? </string>
+    <string name="label_sign_up">Sign Up</string>
+    <string name="label_have_account">Already have an account? </string>
+    <string name="label_login_link">Login</string>
+    <string name="label_edit_info">Edit Info</string>
+    <string name="dev_name">Sanduni Bandara</string>
+</resources>
